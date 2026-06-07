@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube Speed Modifier",
-  "version": "3.1",
+  "version": "1.1",
   "description": "Modify YouTube video playback speed with a simple interface.",
   "permissions": ["activeTab"],
   "icons": {
