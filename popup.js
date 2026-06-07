@@ -21,7 +21,7 @@ async function init() {
       }
     } catch (error) {
 
-      speedVal.innerText = "Refraîchir la page (F5)";
+      speedVal.innerText = "🔁 Refresh the page (F5)";
       slider.disabled = true;
       slider.style.opacity = "0.3";
     }
