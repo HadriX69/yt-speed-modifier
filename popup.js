@@ -27,7 +27,7 @@ async function init() {
     }
 
   } else {
-    speedVal.innerText = "Hors YouTube";
+    speedVal.innerText = "outside of YouTube";
     slider.disabled = true;
     slider.style.opacity = "0.3";
   }
